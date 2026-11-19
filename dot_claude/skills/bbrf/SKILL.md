@@ -36,3 +36,8 @@ Say the rule. Do not spend a paragraph on a mistake nobody is likely to make; a 
 ## Say it so it does not rot
 
 Counts, line numbers, versions, and "today" all go stale on their own. Write the sentence that stays true, or leave the fact where it maintains itself.
+
+## Pull request descriptions
+
+When writing or revising a PR description, read [references/pull-requests.md](references/pull-requests.md).
+
