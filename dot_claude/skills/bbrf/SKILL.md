@@ -25,6 +25,12 @@ A sentence earns its place by changing what the reader knows or does. The restat
 
 A cleft splits one clause in two to front part of it: "it is X that Y", "what Y does is X", "X is what/where/when Y does". The plain clause is shorter and says the same. Cleft to contrast or to correct: if every sentence is focused, none is.
 
+## Save backticks for code
+
+Use backticks for literal code, flags, and paths that would misread as prose.
+Numbers, units, deltas, and component names read fine as plain text;
+if half the sentence is in monospace, nothing stands out.
+
 ## Journey or state
 
 Write what is. A journey — what it used to be, what was tried, how it got here — needs a reason to be on the page, and usually does not have one.
